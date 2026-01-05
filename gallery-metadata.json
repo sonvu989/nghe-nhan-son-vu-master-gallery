@@ -1,0 +1,10 @@
+{
+  "project_name": "Kiến trúc tâm linh Sơn Vũ",
+  "artisan": "Nghệ nhân Sơn Vũ",
+  "village": "Canh Nậu, Thạch Thất, Hà Nội",
+  "website": "https://vach-ngan.com",
+  "collections": [
+    {"name": "Bàn thờ Gỗ Gụ Lào", "style": "Truyền thống"},
+    {"name": "Vách ngăn CNC", "style": "Hiện đại phong thủy"}
+  ]
+}
